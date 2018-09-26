@@ -8,3 +8,6 @@ This wiki will eventually contain full documentation on the architecture, config
 - [botpress-richmessage-testbot](../../botpress-richmessage-testbot)
 - [rasa-richmessage-testbot](../../rasa-richmessage-testbot)
 
+## automated test code:
+- [richmessagebot-automated-tests](../richmessagebot-automated-tests)
+
