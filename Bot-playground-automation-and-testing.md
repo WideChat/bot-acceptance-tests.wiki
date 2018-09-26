@@ -9,5 +9,5 @@ This wiki will eventually contain full documentation on the architecture, config
 - [rasa-richmessage-testbot](../../rasa-richmessage-testbot)
 
 ## automated test code:
-- [richmessagebot-automated-tests](../master/richmessagebot-automated-tests)
+- [richmessagebot-automated-tests](../tree/master/richmessagebot-automated-tests)
 
